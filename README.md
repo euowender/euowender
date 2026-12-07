@@ -1,4 +1,4 @@
-# Olá, eu sou o Wender
+# Olá, eu sou o Wender 👋
 
 ### Analista de Tecnologia | Desenvolvimento de Software
 
@@ -78,11 +78,11 @@ SaaS para negócios com mensalidade que automatiza a cobrança recorrente e fech
 
 ---
 
-## Estatísticas do GitHub
+## Números
 
-![Estatísticas do GitHub de Wender](https://github-readme-stats.vercel.app/api?username=euowender&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Linguagens mais usadas](https://github-readme-stats.vercel.app/api/top-langs/?username=euowender&layout=compact&theme=tokyonight&hide_border=true)
+- **4 projetos públicos** com testes automatizados: CobrançaZen, api-tarefas, inventario-ti e painel-react
+- **61 testes automatizados** somando os projetos de portfólio (22 na API, 28 no inventário e 11 no painel)
+- **1 produto em produção**: CobrançaZen, com pagamentos reais via Asaas e régua de lembretes no WhatsApp oficial
 
 ---
 
