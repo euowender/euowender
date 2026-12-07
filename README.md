@@ -1,4 +1,4 @@
-# Olá, eu sou o Wender 👋
+# Olá, eu sou o Wender 
 
 ### Analista de Tecnologia | Desenvolvimento de Software
 
