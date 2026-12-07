@@ -11,7 +11,7 @@ Analista de Tecnologia com base sólida em infraestrutura e evolução consisten
 - **Base em tecnologia e infraestrutura:** experiência prática com estações Windows, redes, Active Directory, documentação técnica e implantações.
 - **Automação no dia a dia:** uso PowerShell e scripts para automatizar tarefas operacionais, padronizar processos e reduzir trabalho manual.
 - **Desenvolvimento de software:** construo aplicações web full-stack com TypeScript, React e Next.js, APIs REST com Node.js e bancos de dados PostgreSQL.
-- **Produto em produção:** sou o criador do **CobrançaZen**, um SaaS de cobrança de mensalidades já publicado e em testes com pilotos.
+- **Produto em validação:** sou o criador do **CobrançaZen**, um SaaS de cobrança de mensalidades publicado e em validação técnica (integração Asaas em testes sandbox), preparado para os primeiros pilotos.
 - **Formação:** estudante na Universidade São Judas, com rotina acadêmica ativa.
 - **Ferramentas e práticas:** Jira, métodos ágeis, Excel intermediário e inglês intermediário.
 - **Foco atual:** consolidar minha atuação como desenvolvedor, entregando software bem testado, documentado e pronto para uso real.
@@ -53,18 +53,18 @@ Analista de Tecnologia com base sólida em infraestrutura e evolução consisten
 
 ### CobrançaZen — cobrança de mensalidades sem constrangimento
 
-SaaS para negócios com mensalidade que automatiza a cobrança recorrente e fecha o ciclo do pagamento:
+SaaS para negócios com mensalidade, desenhado para automatizar a cobrança recorrente e fechar o ciclo do pagamento sem conferência manual de comprovante:
 
-- **Régua de lembretes no WhatsApp oficial** da Meta (D-3, no vencimento, D+3 e D+7), sem risco de banimento do número do negócio.
-- **Pix, boleto e cartão via Asaas** na conta do próprio negócio, com link de pagamento para o cliente final.
-- **Baixa automática** após a confirmação do pagamento via webhook, sem conferência manual de comprovante.
-- **Painel de acompanhamento** com vencimentos do dia, cobranças atrasadas e valor recuperado.
+- **Régua de lembretes no WhatsApp oficial** da Meta (D-3, no vencimento, D+3 e D+7), usando a API oficial para não expor o número do negócio ao risco de banimento das automações não oficiais.
+- **Pix, boleto e cartão via Asaas** na conta do próprio negócio, com link de pagamento para o cliente final — integração em testes no ambiente sandbox do Asaas.
+- **Baixa automática por webhook** implementada no código, em validação ponta a ponta no sandbox.
+- **Painel de acompanhamento** com vencimentos e cobranças atrasadas.
 
 **Stack:** Next.js 15 · TypeScript · Supabase (PostgreSQL + Auth + RLS) · Asaas · WhatsApp Cloud API · Vercel
 
-**Status:** em produção, em testes com pilotos
+**Status:** publicado e em validação — pagamentos e régua de WhatsApp em testes sandbox, preparado para pilotos (ainda sem pilotos pagantes)
 
-**Links:** [Aplicação](https://recebeai-eight.vercel.app) · [Repositório](https://github.com/euowender/recebeai)
+**Link:** [Aplicação](https://recebeai-eight.vercel.app)
 
 ---
 
@@ -72,18 +72,18 @@ SaaS para negócios com mensalidade que automatiza a cobrança recorrente e fech
 
 | Projeto | Descrição |
 | --- | --- |
-| [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, fila de notificações e 51 testes. |
-| [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com Node.js, Fastify e TypeScript, com testes automatizados. |
-| [inventario-ti](https://github.com/euowender/inventario-ti) | Automação de inventário de TI com Python e PowerShell para coleta e relatório de estações. |
-| [painel-react](https://github.com/euowender/painel-react) | Painel administrativo em React + Vite + TypeScript, com componentes reutilizáveis e testes. |
+| [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, cancelamento/conclusão, fila de notificações com retry e 75 testes. |
+| [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com Node.js, Fastify, TypeScript e SQLite: autenticação Bearer, validação estrita, paginação/filtros/ordenação e 32 testes. |
+| [inventario-ti](https://github.com/euowender/inventario-ti) | CLI de inventário de TI em Python (só biblioteca padrão; psutil opcional) para Linux, macOS e Windows, com relatórios JSON/CSV e 44 testes. |
+| [painel-react](https://github.com/euowender/painel-react) | Painel de consulta de projetos de TI em React + Vite + TypeScript: busca, filtros, ordenação, modal acessível com foco preso e 25 testes. |
 
 ---
 
 ## Números
 
-- **5 projetos públicos** com testes automatizados: CobrançaZen, agenda-pro, api-tarefas, inventario-ti e painel-react
-- **112 testes automatizados** somando os projetos de portfólio (51 no AgendaPro, 22 na API, 28 no inventário e 11 no painel)
-- **1 produto em produção**: CobrançaZen, com pagamentos reais via Asaas e régua de lembretes no WhatsApp oficial
+- **5 projetos públicos**: o CobrançaZen (produto em validação) e 4 projetos de portfólio com testes automatizados
+- **176 testes automatizados** somando os projetos de portfólio (75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
+- **1 produto publicado em validação**: CobrançaZen, com o app no ar e a integração de pagamentos (Asaas) em testes sandbox
 
 ---
 
