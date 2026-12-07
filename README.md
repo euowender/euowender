@@ -72,6 +72,7 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 | Projeto | Descrição |
 | --- | --- |
+| [confirma-antes](https://github.com/euowender/confirma-antes) | Proteção contra golpes bancários para idosos e famílias, em Next.js e TypeScript: verificador de links e mensagens, pausa de segurança no Pix, confirmação familiar com auditoria, botão de pânico e treino antigolpe — 80 testes. |
 | [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, cancelamento/conclusão, fila de notificações com retry e 75 testes. |
 | [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com Node.js, Fastify, TypeScript e SQLite: autenticação Bearer, validação estrita, paginação/filtros/ordenação e 32 testes. |
 | [inventario-ti](https://github.com/euowender/inventario-ti) | CLI de inventário de TI em Python (só biblioteca padrão; psutil opcional) para Linux, macOS e Windows, com relatórios JSON/CSV e 44 testes. |
@@ -81,8 +82,8 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 ## Números
 
-- **5 projetos públicos**: o CobrançaZen (produto em validação) e 4 projetos de portfólio com testes automatizados
-- **176 testes automatizados** somando os projetos de portfólio (75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
+- **6 projetos públicos**: o CobrançaZen (produto em validação) e 5 projetos de portfólio com testes automatizados
+- **256 testes automatizados** somando os projetos de portfólio (80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
 - **1 produto publicado em validação**: CobrançaZen, com o app no ar e a integração de pagamentos (Asaas) em testes sandbox
 
 ---
