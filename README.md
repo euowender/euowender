@@ -72,6 +72,7 @@ SaaS para negócios com mensalidade que automatiza a cobrança recorrente e fech
 
 | Projeto | Descrição |
 | --- | --- |
+| [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, fila de notificações e 51 testes. |
 | [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com Node.js, Fastify e TypeScript, com testes automatizados. |
 | [inventario-ti](https://github.com/euowender/inventario-ti) | Automação de inventário de TI com Python e PowerShell para coleta e relatório de estações. |
 | [painel-react](https://github.com/euowender/painel-react) | Painel administrativo em React + Vite + TypeScript, com componentes reutilizáveis e testes. |
@@ -80,8 +81,8 @@ SaaS para negócios com mensalidade que automatiza a cobrança recorrente e fech
 
 ## Números
 
-- **4 projetos públicos** com testes automatizados: CobrançaZen, api-tarefas, inventario-ti e painel-react
-- **61 testes automatizados** somando os projetos de portfólio (22 na API, 28 no inventário e 11 no painel)
+- **5 projetos públicos** com testes automatizados: CobrançaZen, agenda-pro, api-tarefas, inventario-ti e painel-react
+- **112 testes automatizados** somando os projetos de portfólio (51 no AgendaPro, 22 na API, 28 no inventário e 11 no painel)
 - **1 produto em produção**: CobrançaZen, com pagamentos reais via Asaas e régua de lembretes no WhatsApp oficial
 
 ---
