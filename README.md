@@ -75,6 +75,7 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 | Projeto | Descrição |
 | --- | --- |
 | [empresa360](https://github.com/euowender/empresa360) | ERP full-stack para pequenas empresas: backend Java 21 + Spring Boot, PostgreSQL com migrações Flyway e frontend React em JavaScript puro. Estoque com custo médio ponderado, pedidos com máquina de estados, compras, financeiro com fluxo de caixa, relatórios e 361 testes (259 backend + 102 frontend), com CI contra PostgreSQL real. |
+| [assistente-ia](https://github.com/euowender/assistente-ia) | Assistente de IA com RAG sobre documentos em Python (só biblioteca padrão): chunking por seção, busca TF-IDF + cosseno local, respostas com citações das fontes e score de confiança, embeddings/LLM opcionais, API HTTP, interface web e avaliação de qualidade (14/14 fontes corretas em 1º lugar na base de exemplo) — 85 testes. |
 | [chat-tempo-real](https://github.com/euowender/chat-tempo-real) | Chat em tempo real com WebSocket (Node + TypeScript + SQLite): salas públicas e privadas, presença online, reações, recibos de leitura, histórico persistido e cliente web — 102 testes e teste de carga com 30 clientes (entrega de 100%, p95 de 21 ms). |
 | [ordem-servico-api](https://github.com/euowender/ordem-servico-api) | API de ordens de serviço para assistência técnica em Java 21 e Spring Boot: segurança JWT com papéis, máquina de estados, orçamento com estoque, SLA, relatórios e 114 testes. |
 | [confirma-antes](https://github.com/euowender/confirma-antes) | Proteção contra golpes bancários para idosos e famílias, em Next.js e TypeScript: verificador de links e mensagens, pausa de segurança no Pix, confirmação familiar com auditoria, botão de pânico e treino antigolpe — 80 testes. |
@@ -87,8 +88,8 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 ## Números
 
-- **9 projetos públicos**: o CobrançaZen (produto em validação) e 8 projetos de portfólio com testes automatizados e CI verde no GitHub Actions
-- **833 testes automatizados** somando os projetos de portfólio (361 no Empresa360, 114 na Ordem de Serviço API, 102 no Chat em Tempo Real, 80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
+- **10 projetos públicos**: o CobrançaZen (produto em validação) e 9 projetos de portfólio com testes automatizados e CI verde no GitHub Actions
+- **918 testes automatizados** somando os projetos de portfólio (361 no Empresa360, 114 na Ordem de Serviço API, 102 no Chat em Tempo Real, 85 no Assistente IA, 80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
 - **1 produto publicado em validação**: CobrançaZen, com o app no ar e a integração de pagamentos (Asaas) em testes sandbox
 
 ---
