@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="10 projetos públicos, 918 testes automatizados, CI verde em todos os projetos, 1 produto em validação">
+  <rect width="1200" height="170" rx="12" fill="#0f172a"/>
+  <rect width="1200" height="170" rx="12" fill="none" stroke="#334155"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="150" y="82" font-size="50" font-weight="700" fill="#f8fafc">10</text>
+    <text x="150" y="116" font-size="17" fill="#94a3b8">projetos públicos</text>
+    <text x="450" y="82" font-size="50" font-weight="700" fill="#34d399">918</text>
+    <text x="450" y="116" font-size="17" fill="#94a3b8">testes automatizados</text>
+    <text x="750" y="82" font-size="50" font-weight="700" fill="#38bdf8">100%</text>
+    <text x="750" y="116" font-size="17" fill="#94a3b8">CI verde (GitHub Actions)</text>
+    <text x="1050" y="82" font-size="50" font-weight="700" fill="#f8fafc">1</text>
+    <text x="1050" y="116" font-size="17" fill="#94a3b8">produto em validação</text>
+  </g>
+  <g stroke="#ffffff" stroke-opacity="0.12">
+    <path d="M300 30 V140 M600 30 V140 M900 30 V140"/>
+  </g>
+</svg>

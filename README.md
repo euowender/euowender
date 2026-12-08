@@ -1,136 +1,73 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Wender Rocha — construo software que resolve problema de verdade" width="100%">
+  <img src="assets/banner.png" alt="Wender Rocha de Oliveira — Analista de Tecnologia, Desenvolvimento de Software e Inteligência Artificial Aplicada" width="100%">
 </p>
 
 <p align="center">
-  <a href="mailto:euwenderoliveira@gmail.com"><img src="https://img.shields.io/badge/e--mail-euwenderoliveira%40gmail.com-0e9f6e?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a>
-  <a href="https://github.com/euowender"><img src="https://img.shields.io/badge/GitHub-euowender-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <img src="https://img.shields.io/badge/São_Paulo-Brasil-2563eb?style=for-the-badge&logo=googlemaps&logoColor=white" alt="São Paulo, Brasil">
+  <a href="mailto:euwenderoliveira@gmail.com"><img src="https://img.shields.io/badge/e--mail-euwenderoliveira%40gmail.com-0e9f6e?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="https://github.com/euowender"><img src="https://img.shields.io/badge/GitHub-euowender-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
+  <img src="https://img.shields.io/badge/São_Paulo-Brasil-2563eb?style=flat-square" alt="São Paulo, Brasil">
 </p>
 
 ---
 
-## 👋 Quem sou eu
+## Sobre
 
-Sou o **Wender** — comecei na infraestrutura (estações Windows, redes, Active Directory), aprendi a automatizar o trabalho repetitivo com scripts e, de tanto querer resolver o problema inteiro, virei construtor de software.
+Analista de Tecnologia com experiência prática em infraestrutura (estações Windows, redes, Active Directory, documentação técnica e implantações) e atuação crescente em desenvolvimento de software. Construo sistemas web completos — banco de dados, API, interface, testes automatizados e deploy — com atenção a código limpo, segurança e documentação.
 
-Hoje eu projeto e entrego **sistemas completos**: banco de dados, API, interface, testes e deploy. Meu produto em validação é o **CobrançaZen**, um SaaS que automatiza a cobrança de mensalidades no WhatsApp. E meu foco atual é **IA aplicada**: uso inteligência artificial como ferramenta de construção todos os dias — e estou construindo projetos de IA de verdade, como um assistente com RAG que responde citando as fontes.
+Atualmente desenvolvo o **CobrançaZen**, SaaS de cobrança de mensalidades em validação técnica, e projetos de **inteligência artificial aplicada**, incluindo um assistente com RAG (retrieval-augmented generation) que responde a perguntas sobre documentos com citações das fontes. Sou estudante na Universidade São Judas.
 
-> Minha regra de trabalho: nada é "pronto" sem evidência — teste rodando, build passando e a página conferida no ar.
-
-- 🎓 Estudante na **Universidade São Judas** (Fundamentos de Inteligência Artificial no caminho)
-- 🛠️ Base forte em **infraestrutura e automação** (PowerShell, redes, AD, documentação técnica)
-- 🚀 Construo em **TypeScript, Java, Python e React** — full-stack, do banco à interface
-- 🤖 Foco em **IA aplicada a produtos reais**: automação, assistentes e fluxos inteligentes
-- 🎯 **Buscando estágio em IA** — quero aprender com quem já está construindo o futuro
+**Objetivo atual:** oportunidade de estágio em inteligência artificial aplicada (automação inteligente, assistentes e produtos com modelos de linguagem), unindo a base de infraestrutura à construção de software.
 
 ---
 
-## 🧭 Minha trajetória
+## Áreas de atuação
 
-| Etapa | O que aprendi na prática |
+| Área | Experiência |
 | --- | --- |
-| 🖥️ **Infraestrutura** | Estações Windows, redes, Active Directory, implantações e documentação técnica na Wtime |
-| ⚙️ **Automação** | PowerShell e scripts para eliminar trabalho manual e padronizar processos |
-| 💻 **Desenvolvimento** | APIs, SaaS multi-tenant, ERPs e sistemas em tempo real — sempre com testes e CI |
-| 🤖 **IA aplicada** | Assistentes com RAG, automação inteligente e IA como copiloto de construção |
+| **Infraestrutura e suporte** | Estações Windows, redes, Active Directory, implantações e documentação técnica |
+| **Automação** | PowerShell e scripts para padronização de processos e redução de trabalho manual |
+| **Desenvolvimento full-stack** | APIs REST, SaaS multi-tenant, ERPs e sistemas em tempo real |
+| **Inteligência artificial aplicada** | Assistentes com RAG, automação de fluxos e integração com APIs de modelos de linguagem |
+| **Qualidade e entrega** | Testes automatizados, integração contínua, Docker e deploy em nuvem |
 
 ---
 
-## 🌟 Projeto em destaque
+## Projeto em destaque
 
-### 💚 CobrançaZen — cobrança de mensalidades sem constrangimento
+### CobrançaZen — cobrança de mensalidades sem constrangimento
 
-SaaS para negócios com mensalidade (academias, escolas, clínicas, salões, coworkings): ele lembra o cliente de pagar pelo **WhatsApp oficial da Meta**, gera o **Pix via Asaas** na conta do próprio negócio e dá **baixa automática** quando o pagamento cai — sem conferência manual de comprovante e sem o constrangimento de cobrar na mão.
+SaaS para negócios com cobrança recorrente (academias, escolas, clínicas, salões e coworkings). O sistema automatiza o ciclo de cobrança: lembretes pela API oficial do WhatsApp, geração de Pix e links de pagamento via Asaas na conta do próprio negócio e baixa automática por webhook, sem conferência manual de comprovantes.
 
-- 📲 Régua de lembretes D-3 → vencimento → D+3 → D+7, e quem pagou sai da régua
-- 💸 Pix, boleto e cartão pelo Asaas, com o dinheiro caindo direto na conta do negócio
-- 📊 Painel com vencimentos, atrasados e valor recuperado
-- 🛡️ WhatsApp oficial (sem risco de banimento de número) e segurança em camadas (RLS, criptografia, rate limit)
+- Régua de lembretes D-3, no vencimento, D+3 e D+7, com remoção automática de quem já pagou
+- Pix, boleto e cartão via Asaas, com o valor recebido diretamente na conta do negócio
+- Painel com vencimentos, cobranças atrasadas e valor recuperado
+- Segurança em camadas: row-level security, criptografia de credenciais e rate limiting
 
-**Stack:** Next.js 15 · TypeScript · Supabase (PostgreSQL + Auth + RLS) · Asaas · WhatsApp Cloud API · Vercel
+**Stack:** Next.js 15 · TypeScript · Supabase (PostgreSQL, Auth e RLS) · Asaas · WhatsApp Cloud API · Vercel
 
-**Status:** publicado e em validação técnica (pagamentos e régua em testes sandbox), preparado para os primeiros pilotos
+**Status:** publicado e em validação técnica (pagamentos e régua de mensagens em testes sandbox), preparado para os primeiros pilotos
 
-**👉 [Ver a aplicação no ar](https://recebeai-eight.vercel.app)**
-
----
-
-## 🧩 Projetos que contam minha história
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🏢 [Empresa360](https://github.com/euowender/empresa360)
-**ERP full-stack para pequenas empresas** — o maior projeto da vitrine.
-
-Backend Java 21 + Spring Boot, PostgreSQL com Flyway e frontend React em JavaScript puro. Estoque com custo médio ponderado, pedidos com máquina de estados, compras, financeiro com fluxo de caixa e relatórios.
-
-`Java` `Spring Boot` `PostgreSQL` `React` · **361 testes** · [site no ar](https://empresa360-omega.vercel.app)
-
-</td>
-<td width="50%" valign="top">
-
-### 🤖 [Assistente IA](https://github.com/euowender/assistente-ia)
-**IA com RAG sobre documentos** — pergunta, ele responde citando a fonte.
-
-Chunking por seção, busca TF-IDF + cosseno 100% local, respostas com citações e score de confiança (se não encontra, admite — não inventa). Avaliação de qualidade: **14/14 fontes corretas em 1º lugar**.
-
-`Python` `RAG` `TF-IDF` · **85 testes**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 💬 [Chat em Tempo Real](https://github.com/euowender/chat-tempo-real)
-**Mensageria WebSocket completa**: salas públicas e privadas, presença online, reações e recibos de leitura ("visto").
-
-Teste de carga com 30 clientes simultâneos: **100% das mensagens entregues**, p95 de 21 ms.
-
-`Node` `TypeScript` `WebSocket` · **102 testes**
-
-</td>
-<td width="50%" valign="top">
-
-### 🛡️ [ConfirmaAntes](https://github.com/euowender/confirma-antes)
-**Proteção contra golpes bancários** para idosos e famílias.
-
-Verificador de links e mensagens suspeitas, pausa de segurança antes do Pix, confirmação familiar com auditoria, botão de pânico e treino antigolpe. Tecnologia a serviço de quem mais precisa.
-
-`Next.js` `TypeScript` · **80 testes**
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🔧 [Ordem de Serviço API](https://github.com/euowender/ordem-servico-api)
-**API de assistência técnica** em Java 21 + Spring Boot: JWT com papéis, máquina de estados da ordem, orçamento com baixa de estoque, SLA por prioridade e relatórios.
-
-`Java 21` `Spring Boot` `JWT` · **114 testes**
-
-</td>
-<td width="50%" valign="top">
-
-### 📅 [AgendaPro](https://github.com/euowender/agenda-pro)
-**SaaS de agendamento multi-tenant**: cada negócio com seus dados isolados, RBAC, detecção de conflitos de horário e fila de notificações com retry.
-
-`Next.js` `TypeScript` · **75 testes**
-
-</td>
-</tr>
-</table>
-
-**Também na vitrine:**
-[api-tarefas](https://github.com/euowender/api-tarefas) — API REST com Fastify, validação estrita e paginação (32 testes) ·
-[inventario-ti](https://github.com/euowender/inventario-ti) — CLI de inventário em Python para Linux, macOS e Windows (44 testes) ·
-[painel-react](https://github.com/euowender/painel-react) — painel React acessível com busca e filtros (25 testes)
+**Acesso:** [aplicação no ar](https://recebeai-eight.vercel.app)
 
 ---
 
-## 🛠️ Minhas ferramentas
+## Projetos selecionados
+
+| Projeto | Descrição | Stack | Testes |
+| --- | --- | --- | --- |
+| [empresa360](https://github.com/euowender/empresa360) | ERP full-stack para pequenas empresas: estoque com custo médio ponderado, pedidos com máquina de estados, compras, financeiro com fluxo de caixa e relatórios. CI validado contra PostgreSQL real. [Site no ar](https://empresa360-omega.vercel.app) | Java 21, Spring Boot, PostgreSQL, React | 361 |
+| [assistente-ia](https://github.com/euowender/assistente-ia) | Assistente de IA com RAG sobre documentos: chunking por seção, busca TF-IDF local, respostas com citações e score de confiança, API HTTP, interface web e avaliação de qualidade (14/14 fontes corretas em 1º lugar na base de exemplo). | Python, RAG, TF-IDF | 85 |
+| [chat-tempo-real](https://github.com/euowender/chat-tempo-real) | Chat em tempo real com salas públicas e privadas, presença online, reações e recibos de leitura. Teste de carga com 30 clientes simultâneos: 100% de entrega, p95 de 21 ms. | Node.js, TypeScript, WebSocket | 102 |
+| [ordem-servico-api](https://github.com/euowender/ordem-servico-api) | API de ordens de serviço para assistência técnica: autenticação JWT com papéis, máquina de estados, orçamento com baixa de estoque, SLA por prioridade e relatórios. | Java 21, Spring Boot | 114 |
+| [confirma-antes](https://github.com/euowender/confirma-antes) | Proteção contra golpes bancários para idosos e famílias: verificador de links e mensagens, pausa de segurança antes do Pix, confirmação familiar com auditoria e treino antigolpe. | Next.js, TypeScript | 80 |
+| [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com RBAC, detecção de conflitos de horário e fila de notificações com retry. | Next.js, TypeScript | 75 |
+| [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com autenticação Bearer, validação estrita, paginação, filtros e ordenação. | Node.js, Fastify, TypeScript | 32 |
+| [inventario-ti](https://github.com/euowender/inventario-ti) | CLI de inventário de TI para Linux, macOS e Windows, com relatórios em JSON e CSV. | Python | 44 |
+| [painel-react](https://github.com/euowender/painel-react) | Painel de consulta de projetos de TI com busca, filtros, ordenação e acessibilidade. | React, Vite, TypeScript | 25 |
+
+---
+
+## Competências técnicas
 
 **Linguagens**
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
@@ -153,38 +90,32 @@ Verificador de links e mensagens suspeitas, pausa de segurança antes do Pix, co
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
-**Qualidade e entrega**
+**Qualidade, entrega e integrações**
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
 ![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![JUnit](https://img.shields.io/badge/JUnit_5-25A162?style=flat-square&logo=junit5&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**IA e automação**
-![RAG](https://img.shields.io/badge/RAG-7c3aed?style=flat-square)
-![LLMs](https://img.shields.io/badge/LLMs-0ea5e9?style=flat-square)
 ![WhatsApp API](https://img.shields.io/badge/WhatsApp_Cloud_API-25D366?style=flat-square&logo=whatsapp&logoColor=white)
 ![Asaas](https://img.shields.io/badge/Asaas_Pix-003087?style=flat-square)
 
 ---
 
-## 📈 Em números
+## Indicadores
 
 <p align="center">
-  <img src="assets/numeros.svg" alt="10 projetos públicos, 918 testes automatizados, CI verde em todos, 1 produto em validação" width="100%">
+  <img src="assets/numeros.png" alt="10 projetos públicos, 918 testes automatizados, CI verde em todos os projetos, 1 produto em validação" width="100%">
 </p>
 
-Cada projeto da vitrine tem testes automatizados e CI verde no GitHub Actions — o que está escrito aqui é o que o código entrega.
+Todos os projetos públicos possuem testes automatizados e integração contínua verde no GitHub Actions.
 
 ---
 
-## 💬 Vamos conversar?
+## Contato
 
-Estou em busca de um **estágio em IA** (IA aplicada, automação inteligente, produtos com LLM) e também aberto a colaborações em projetos web e SaaS.
+- **E-mail:** [euwenderoliveira@gmail.com](mailto:euwenderoliveira@gmail.com)
+- **GitHub:** [github.com/euowender](https://github.com/euowender)
+- **Produto:** [CobrançaZen](https://recebeai-eight.vercel.app)
 
-- 📧 **E-mail:** [euwenderoliveira@gmail.com](mailto:euwenderoliveira@gmail.com)
-- 🐙 **GitHub:** [github.com/euowender](https://github.com/euowender)
-- 💚 **Produto:** [CobrançaZen no ar](https://recebeai-eight.vercel.app)
-
-<p align="center"><i>Construindo, testando e colocando no ar — um projeto de cada vez. 🚀</i></p>
+Aberto a oportunidades de estágio em inteligência artificial aplicada e a colaborações em projetos web e SaaS.
