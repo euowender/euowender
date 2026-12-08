@@ -25,6 +25,7 @@ Analista de Tecnologia com base sólida em infraestrutura e evolução consisten
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Java](https://img.shields.io/badge/Java_21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
@@ -33,6 +34,7 @@ Analista de Tecnologia com base sólida em infraestrutura e evolução consisten
 
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Fastify](https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![APIs REST](https://img.shields.io/badge/APIs_REST-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -72,6 +74,7 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 | Projeto | Descrição |
 | --- | --- |
+| [ordem-servico-api](https://github.com/euowender/ordem-servico-api) | API de ordens de serviço para assistência técnica em Java 21 e Spring Boot: segurança JWT com papéis, máquina de estados, orçamento com estoque, SLA, relatórios e 114 testes. |
 | [confirma-antes](https://github.com/euowender/confirma-antes) | Proteção contra golpes bancários para idosos e famílias, em Next.js e TypeScript: verificador de links e mensagens, pausa de segurança no Pix, confirmação familiar com auditoria, botão de pânico e treino antigolpe — 80 testes. |
 | [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, cancelamento/conclusão, fila de notificações com retry e 75 testes. |
 | [api-tarefas](https://github.com/euowender/api-tarefas) | API REST de tarefas com Node.js, Fastify, TypeScript e SQLite: autenticação Bearer, validação estrita, paginação/filtros/ordenação e 32 testes. |
@@ -82,8 +85,8 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 ## Números
 
-- **6 projetos públicos**: o CobrançaZen (produto em validação) e 5 projetos de portfólio com testes automatizados
-- **256 testes automatizados** somando os projetos de portfólio (80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
+- **7 projetos públicos**: o CobrançaZen (produto em validação) e 6 projetos de portfólio com testes automatizados
+- **370 testes automatizados** somando os projetos de portfólio (114 na Ordem de Serviço API, 80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
 - **1 produto publicado em validação**: CobrançaZen, com o app no ar e a integração de pagamentos (Asaas) em testes sandbox
 
 ---
