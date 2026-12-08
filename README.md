@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner-perfil.png" alt="Wender Rocha de Oliveira — Analista de Tecnologia, Desenvolvimento de Software e Inteligência Artificial Aplicada" width="100%">
+  <img src="https://euowender.github.io/euowender/assets/banner-perfil.png" alt="Wender Rocha de Oliveira — Analista de Tecnologia, Desenvolvimento de Software e Inteligência Artificial Aplicada" width="100%">
 </p>
 
 <p align="center">
@@ -105,7 +105,7 @@ SaaS para negócios com cobrança recorrente (academias, escolas, clínicas, sal
 ## Indicadores
 
 <p align="center">
-  <img src="assets/indicadores.png" alt="10 projetos públicos, 918 testes automatizados, CI verde em todos os projetos, 1 produto em validação" width="100%">
+  <img src="https://euowender.github.io/euowender/assets/indicadores.png" alt="10 projetos públicos, 918 testes automatizados, CI verde em todos os projetos, 1 produto em validação" width="100%">
 </p>
 
 Todos os projetos públicos possuem testes automatizados e integração contínua verde no GitHub Actions.
