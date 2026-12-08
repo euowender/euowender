@@ -55,6 +55,7 @@ SaaS para negócios com cobrança recorrente (academias, escolas, clínicas, sal
 
 | Projeto | Descrição | Stack | Testes |
 | --- | --- | --- | --- |
+| [pipeline-dados](https://github.com/euowender/pipeline-dados) | Pipeline de dados (ETL): coleta de CSV/JSON, regras de qualidade com quarentena, modelo dimensional idempotente, indicadores conferidos e dashboard. | Python, SQLite, JavaScript | 114 |
 | [empresa360](https://github.com/euowender/empresa360) | ERP full-stack para pequenas empresas: estoque com custo médio ponderado, pedidos com máquina de estados, compras, financeiro com fluxo de caixa e relatórios. CI validado contra PostgreSQL real. [Site no ar](https://empresa360-omega.vercel.app) | Java 21, Spring Boot, PostgreSQL, React | 391 |
 | [assistente-ia](https://github.com/euowender/assistente-ia) | Assistente de IA com RAG sobre documentos: chunking por seção, busca TF-IDF local, respostas com citações e score de confiança, API HTTP, interface web e avaliação de qualidade (14/14 fontes corretas em 1º lugar na base de exemplo). | Python, RAG, TF-IDF | 85 |
 | [chat-tempo-real](https://github.com/euowender/chat-tempo-real) | Chat em tempo real com salas públicas e privadas, presença online, reações e recibos de leitura. Teste de carga com 30 clientes simultâneos: 100% de entrega, p95 de 21 ms. | Node.js, TypeScript, WebSocket | 102 |
@@ -105,7 +106,7 @@ SaaS para negócios com cobrança recorrente (academias, escolas, clínicas, sal
 ## Indicadores
 
 <p align="center">
-  <img src="https://euowender.github.io/euowender/assets/indicadores.png" alt="10 projetos públicos, 948 testes automatizados, CI verde em todos os projetos, 1 produto em validação" width="100%">
+  <img src="https://euowender.github.io/euowender/assets/indicadores.png" alt="11 projetos públicos, 1.062 testes automatizados, CI verde em todos os projetos, 1 produto em validação" width="100%">
 </p>
 
 Todos os projetos públicos possuem testes automatizados e integração contínua verde no GitHub Actions.
