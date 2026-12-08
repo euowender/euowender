@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Wender Rocha de Oliveira — construo software que resolve problema de verdade">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0d2136"/>
+      <stop offset="1" stop-color="#06382b"/>
+    </linearGradient>
+    <linearGradient id="acento" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="brilho" cx="0.85" cy="0.15" r="0.55">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="brilho2" cx="0.08" cy="0.95" r="0.5">
+      <stop offset="0" stop-color="#34d399" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#34d399" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="320" fill="url(#fundo)"/>
+  <rect width="1200" height="320" fill="url(#brilho)"/>
+  <rect width="1200" height="320" fill="url(#brilho2)"/>
+
+  <!-- grade sutil -->
+  <g stroke="#ffffff" stroke-opacity="0.05">
+    <path d="M0 80 H1200 M0 160 H1200 M0 240 H1200"/>
+    <path d="M200 0 V320 M400 0 V320 M600 0 V320 M800 0 V320 M1000 0 V320"/>
+  </g>
+
+  <!-- nós de rede -->
+  <g fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="1.5">
+    <path d="M930 90 L1010 150 L940 220"/>
+    <path d="M1010 150 L1090 100"/>
+    <path d="M1010 150 L1080 230"/>
+    <path d="M930 90 L1090 100"/>
+  </g>
+  <g>
+    <circle cx="930" cy="90" r="7" fill="#34d399"/>
+    <circle cx="1010" cy="150" r="10" fill="#38bdf8"/>
+    <circle cx="940" cy="220" r="6" fill="#34d399"/>
+    <circle cx="1090" cy="100" r="6" fill="#fbbf24"/>
+    <circle cx="1080" cy="230" r="8" fill="#38bdf8"/>
+  </g>
+
+  <text x="70" y="105" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="600" fill="#34d399" letter-spacing="3">OLÁ, EU SOU</text>
+  <text x="68" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" fill="#f8fafc">Wender Rocha</text>
+  <text x="70" y="212" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#cbd5e1">Construo software que resolve problema de verdade —</text>
+  <text x="70" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" fill="#cbd5e1">da infraestrutura ao produto, com IA no caminho.</text>
+
+  <rect x="70" y="268" width="300" height="6" rx="3" fill="url(#acento)"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
+    <rect x="70" y="282" width="150" height="30" rx="15" fill="#34d399" fill-opacity="0.16" stroke="#34d399" stroke-opacity="0.6"/>
+    <text x="145" y="302" text-anchor="middle" fill="#6ee7b7">Full-stack</text>
+    <rect x="232" y="282" width="150" height="30" rx="15" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.6"/>
+    <text x="307" y="302" text-anchor="middle" fill="#7dd3fc">IA aplicada</text>
+    <rect x="394" y="282" width="190" height="30" rx="15" fill="#fbbf24" fill-opacity="0.14" stroke="#fbbf24" stroke-opacity="0.6"/>
+    <text x="489" y="302" text-anchor="middle" fill="#fcd34d">Produto &amp; automação</text>
+  </g>
+</svg>

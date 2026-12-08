@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="190" viewBox="0 0 1200 190" role="img" aria-label="10 projetos públicos, 918 testes automatizados, 1 produto em validação, CI verde em todos os projetos">
+  <defs>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a"/>
+      <stop offset="1" stop-color="#123528"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="190" rx="18" fill="url(#card)"/>
+  <rect width="1200" height="190" rx="18" fill="none" stroke="#34d399" stroke-opacity="0.35"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="150" y="92" font-size="58" font-weight="800" fill="#f8fafc">10</text>
+    <text x="150" y="126" font-size="19" fill="#94a3b8">projetos públicos</text>
+
+    <text x="450" y="92" font-size="58" font-weight="800" fill="#34d399">918</text>
+    <text x="450" y="126" font-size="19" fill="#94a3b8">testes automatizados</text>
+
+    <text x="750" y="92" font-size="58" font-weight="800" fill="#38bdf8">100%</text>
+    <text x="750" y="126" font-size="19" fill="#94a3b8">CI verde no GitHub Actions</text>
+
+    <text x="1050" y="92" font-size="58" font-weight="800" fill="#fbbf24">1</text>
+    <text x="1050" y="126" font-size="19" fill="#94a3b8">produto em validação</text>
+  </g>
+
+  <g stroke="#ffffff" stroke-opacity="0.12">
+    <path d="M300 35 V155 M600 35 V155 M900 35 V155"/>
+  </g>
+</svg>
