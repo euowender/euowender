@@ -74,6 +74,7 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 | Projeto | Descrição |
 | --- | --- |
+| [empresa360](https://github.com/euowender/empresa360) | ERP full-stack para pequenas empresas: backend Java 21 + Spring Boot, PostgreSQL com migrações Flyway e frontend React em JavaScript puro. Estoque com custo médio ponderado, pedidos com máquina de estados, compras, financeiro com fluxo de caixa, relatórios e 361 testes (259 backend + 102 frontend), com CI contra PostgreSQL real. |
 | [ordem-servico-api](https://github.com/euowender/ordem-servico-api) | API de ordens de serviço para assistência técnica em Java 21 e Spring Boot: segurança JWT com papéis, máquina de estados, orçamento com estoque, SLA, relatórios e 114 testes. |
 | [confirma-antes](https://github.com/euowender/confirma-antes) | Proteção contra golpes bancários para idosos e famílias, em Next.js e TypeScript: verificador de links e mensagens, pausa de segurança no Pix, confirmação familiar com auditoria, botão de pânico e treino antigolpe — 80 testes. |
 | [agenda-pro](https://github.com/euowender/agenda-pro) | SaaS de agendamento multi-tenant com Next.js e TypeScript: RBAC, conflitos de horário, cancelamento/conclusão, fila de notificações com retry e 75 testes. |
@@ -85,8 +86,8 @@ SaaS para negócios com mensalidade, desenhado para automatizar a cobrança reco
 
 ## Números
 
-- **7 projetos públicos**: o CobrançaZen (produto em validação) e 6 projetos de portfólio com testes automatizados
-- **370 testes automatizados** somando os projetos de portfólio (114 na Ordem de Serviço API, 80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
+- **8 projetos públicos**: o CobrançaZen (produto em validação) e 7 projetos de portfólio com testes automatizados e CI verde no GitHub Actions
+- **731 testes automatizados** somando os projetos de portfólio (361 no Empresa360, 114 na Ordem de Serviço API, 80 no ConfirmaAntes, 75 no AgendaPro, 32 na API de Tarefas, 44 no inventário e 25 no painel)
 - **1 produto publicado em validação**: CobrançaZen, com o app no ar e a integração de pagamentos (Asaas) em testes sandbox
 
 ---
